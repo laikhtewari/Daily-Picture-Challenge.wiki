@@ -18,10 +18,9 @@ Brad, a 21-year-old photography student at RISD loves the exhilarating rush of c
 
 #Technical
 
-##External Services
+##External Services  
 
 - Parse: storing accounts, photos, upvotes/downvotes
-- 
 
 ##Screens
 
