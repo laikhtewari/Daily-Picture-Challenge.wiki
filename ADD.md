@@ -34,19 +34,19 @@ Take a picture: Takes user to camera where they can take a photo
 
 ###Views
 
--login
--Tab bar 1: Today's pics
+-login  
+-Tab bar 1: Today's pics  
 -Tab bar 2: Take a pic
 
 ###View Controllers
 
--login view controller
--todays pics view controller
+-login view controller  
+-todays pics view controller  
 -take pic view controller
 
 ###Classes
 
--picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)
+-picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)  
 -parse helper class
 
 ##Data Models
