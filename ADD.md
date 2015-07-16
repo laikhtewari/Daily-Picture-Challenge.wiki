@@ -46,12 +46,17 @@ Take a picture: Takes user to camera where they can take a photo
 
 ###Classes
 
--picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)  
--parse helper class
+- picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)    
+- vote class: stores from which user, up or down vote, which picture  
+- flagged content class: points to a picture, points to a fromUser
+- parse helper class
 
 ##Data Models
 
--User: 
+- user: email address, password, username  
+- picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)    
+- vote class: stores from which user, up or down vote, which picture  
+- flagged content class: points to a picture, points to a fromUser
 
 #MVP Milestones
 
@@ -63,10 +68,10 @@ Get all the pics from parse and put them in the today's pics tab - 2 days
 implement ability to upvote or downvote pics - 3 days  
 Display the challenge and then update everyday - 3 days   
 Implement ability to flag posts as inappropriate - 3 days
-Add notifications to remind users to log on, take photos, etc and to notify of vote status every x hours
+Add notifications to remind users to log on, take photos, etc and to notify of vote status every x hours - 3 days
 
 -------------------------------------------------------------------
-16 days * 1.2 (for buffer) = 20 days
+19 days * 1.2 (for buffer) = 23 days
 
 ##Week of July 13
 - [ ] Make wireframes design - 1 day
@@ -83,9 +88,10 @@ Add notifications to remind users to log on, take photos, etc and to notify of v
 - [ ] Display the challenge and then update everyday - 3 days
 
 ##Week of August 3
-- [ ] Implement directions from Uber account - 3 days
-- [ ] test, test, and retest
+- [ ] Implement ability to flag posts as inappropriate - 3 days  
+- [ ] Add notifications to remind users to log on, take photos, etc and to notify of vote status every x hours - 2 days
 
 ##Week of August 10
-- [ ] final tweaks, adjustments, testing, more adjustments
-- [ ] August 15: Demo Day
+- [ ] Add notifications to remind users to log on, take photos, etc and to notify of own pic's vote status every x hours (cont) - 1 day
+
+##August 15: Demo Day
