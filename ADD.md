@@ -75,8 +75,8 @@ Add notifications to remind users to log on, take photos, etc and to notify of v
 
 ##Week of July 13
 - [ ] Make wireframes design - 1 day
-- [ ] make basic Xcode layout - 1 day    
-- [ ] Set up Parse - 1 day
+- [x] make basic Xcode layout - 1 day    
+- [x] Set up Parse - 1 day
 
 ##Week of July 20
 - [ ] Create ability to take pics and put them on the today's pics tab - 2 days
