@@ -2,7 +2,7 @@ Welcome to the Daily-Picture-Challenge wiki!
 
 #Objective
 
-My app, -----, creates a daily challenge for users to complete by taking a photo. Other users can then upvote or downvote the photos, and at the end of the day, the photo with the highest rank will be featured. This app aims to "gameify" and add a competition to photosharing. 
+My app, -----, creates a daily challenge for users to complete by taking a photo. Other users can then vote for photos, and at the end of the day, the photo with the most votes will be featured. This app aims to "gameify" and add a competition to photosharing. 
 
 #Audience
 
@@ -20,7 +20,7 @@ Brad, a 21-year-old photography student at RISD loves the exhilarating rush of c
 
 ##External Services  
 
-- Parse: storing accounts, photos, upvotes/downvotes
+- Parse: storing accounts, photos, upvotes
 
 ##Screens
 
@@ -46,9 +46,10 @@ Take a picture: Takes user to camera where they can take a photo
 
 ###Classes
 
-- picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)    
-- vote class: stores from which user, up or down vote, which picture  
+- picture class: stores pic file, votes 
+- vote class: stores from which user, which picture  
 - flagged content class: points to a picture, points to a fromUser
+- challenge class: gets challenges from class every day and then displays them  
 - parse helper class
 
 ##Data Models
@@ -57,6 +58,7 @@ Take a picture: Takes user to camera where they can take a photo
 - picture class: stores pic file, votes (each upvote is +1, each down vote is -1, so if a pic gets 3 up and 2 down, the final vote is 1)    
 - vote class: stores from which user, up or down vote, which picture  
 - flagged content class: points to a picture, points to a fromUser
+- challenge
 
 #MVP Milestones
 
