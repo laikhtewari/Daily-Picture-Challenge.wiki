@@ -82,7 +82,8 @@ Add notifications to remind users to log on, take photos, etc and to notify of v
 
 ##Week of July 20
 - [x] Create ability to take pics and put them on the today's pics tab - 2 days
-- [ ] Get all the pics from parse and put them in the today's pics tab - 2 days 
+- [x] Get all the pics from parse and put them in the today's pics tab - 2 days 
+- [ ] Fix app crashing whenever there is no challenge in Parse
 - [ ] implement ability to upvote or downvote pics - 1 day
 
 ##Week of July 27
