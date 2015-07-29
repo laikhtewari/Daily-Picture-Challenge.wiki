@@ -89,6 +89,7 @@ Add notifications to remind users to log on, take photos, etc and to notify of v
 - [x] Error handling when camera is unavailable
 - [x] Display the challenge and then update everyday - 3 days
 - [x] Add pointer challenge to photo when uploaded
+- [ ] Research voting methods
 - [ ] implement ability to vote for pics - 2 days
 
 ##Week of August 3
