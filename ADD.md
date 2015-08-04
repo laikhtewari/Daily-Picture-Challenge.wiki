@@ -93,7 +93,7 @@ Add notifications to remind users to log on, take photos, etc and to notify of v
 - [ ] implement ability to vote for pics - 2 days
 
 ##Week of August 3
-- [ ] Implement ability to flag posts as inappropriate - 3 days  
+- [x] Implement ability to flag posts as inappropriate - 3 days  
 - [ ] Add notifications to remind users to log on, take photos, etc and to notify of vote status every x hours - 2 days
 
 ##Week of August 10
